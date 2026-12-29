@@ -17,7 +17,7 @@
 
 | 姓名 | 学号 | 负责模块 | 主要文件/目录 |
 |------|------|----------|---------------|
-| （请填写姓名） | （请填写学号） | 全栈（后端为主 + 演示前端） | `backend/src/main/java/com/example/maintenance/`、`frontend/src/`、`README.md` |
+| 黄湘 | 23219111332 | 全栈（后端为主 + 演示前端） | `backend/src/main/java/com/example/maintenance/`、`frontend/src/`、`README.md` |
 
 > 说明：本项目为个人独立完成。后端严格分层实现，前端用于接口调用与现场演示。
 
